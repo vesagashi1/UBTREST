@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:5173",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\Adrian Koshi\\Desktop\\UbtRest\\UbtRest.Server\\..\\ubtrest.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

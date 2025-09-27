@@ -1,0 +1,6 @@
+@UbtRest.Server_HostAddress = http://localhost:5092
+
+GET {{UbtRest.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

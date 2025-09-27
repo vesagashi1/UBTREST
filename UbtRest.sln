@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UbtRest.Server", "UbtRest.Server\UbtRest.Server.csproj", "{E5589C6B-E1B8-49BD-9757-C4197A3EC0D8}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "ubtrest.client", "ubtrest.client\ubtrest.client.esproj", "{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5589C6B-E1B8-49BD-9757-C4197A3EC0D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5589C6B-E1B8-49BD-9757-C4197A3EC0D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5589C6B-E1B8-49BD-9757-C4197A3EC0D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5589C6B-E1B8-49BD-9757-C4197A3EC0D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A57B1C32-B2F1-4C50-BB84-041ADE5DC1B2}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1380B35B-7D3A-4BB4-9B8D-F3FAAD623759}
+	EndGlobalSection
+EndGlobal
